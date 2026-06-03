@@ -1,0 +1,23 @@
+<<<<<<< HEAD
+- name: Create Pathnex user
+  hosts: all
+  become: yes
+
+  tasks:
+    - name: Create user pathnex-admin
+      user:
+        name: pathnex-admin
+        shell: /bin/bash
+=======
+# What I did today
+# an hour - Revised Datadog
+# 30 mins coding
+# 1 hours English speaking/watching movies
+# 2 hours - 2 set question
+
+## Tomorrow's Task
+# ELK, Kafka, Terraform reviiosn
+# 1 hour coding
+# 1 hour English reading
+# 1 hour Quesion Papeh
+>>>>>>> 658964d4e90eb53e0b1d82a9b98b90bd17e2d060
